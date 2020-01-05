@@ -41,6 +41,7 @@
 `git commit -m "Change README."` コメント付きでコミット
 
 * `git commit --no-edit` エディタ立ち上げずコメント無しでコミット
+* `git commit --amend` コミットを上書き
 * `git add .` すべてステージに追加
 * `git reset .` すべてステージから除去 
 * `git cherry-pick [commit id]` 指定したコミットをブランチ現在地に取り込む
