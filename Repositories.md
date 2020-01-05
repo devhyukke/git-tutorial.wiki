@@ -2,34 +2,43 @@
 
 ## Description
 
-### Command
-使用したことのあるコマンド
+### 💻 Command
+`git clone git@github.com:xxxx/xxxx.git` 作成したリポジトリをローカル環境に複製
 
-#### a) Commits
-* `git cherry-pick [commit id]` 指定したコミットをブランチ現在地に取り込む
-    * `git cherry-pick 1c748c18c6f9251dfab092d094fab6ea43b7deb4` ユニークなコミットIDを指定
-* `git revert [commit id]` 指定したコミットを差し戻しする
-    * `git revert [commit id] --no-edit` エディタ Vim を開かずにコミットメッセージを編集しない
+* 複製元はGitHubのWebページ上にある[SSH clone URL]を指定
+* `git status` リポジトリの状況を確認
+* `git log` ログを出力
 
-#### b) Branches
+#### a) Branches
 `git branch` ブランチを確認
 
 * `git branch -r` リモートブランチを確認 `-r`
 
-##### c) Checkout
+##### Checkout
 `git checkout [local] [remote]` リモートブランチをローカルにチェックアウト
 
 * `git checkout any_feature origin/any_feature ` 
 * `git checkout -b any_feature origin/any_feature` ブランチ作成＆チェックアウトを併せて実行 `-b`
 
-##### d) Pull
+##### Git Flow
+* `brew install git-flow` Git Flow インストール
+    * コマンドで Git Flow を扱えるようにする
+
+##### b) Pull
 `git pull` リモートブランチからローカルブランチにプル
 
 * `git pull origin [remote]:[local]` 指定したリモートブランチをローカルにプル
 * `git pull origin master:master` ローカルブランチ現在地を切り替えずにプル可能
     * `origin` は、デフォルトのリポジトリの場所の別名
 
-##### e) Push
+#### c) Commits
+* `git add` ステージに追加
+* `git cherry-pick [commit id]` 指定したコミットをブランチ現在地に取り込む
+    * `git cherry-pick 1c748c18c6f9251dfab092d094fab6ea43b7deb4` ユニークなコミットIDを指定
+* `git revert [commit id]` 指定したコミットを差し戻しする
+    * `git revert [commit id] --no-edit` エディタ Vim を開かずにコミットメッセージを編集しない
+
+##### d) Push
 `git push` リモートブランチにローカルブランチをプッシュ
 
 * オプションなしの場合、カレントブランチと push.default 設定によって挙動が決まる
@@ -38,14 +47,14 @@
 * `git push origin [branch]` 対象のブランチをプッシュする
     * `git push origin HEAD` ブランチ名を省略可能
 
-##### f) Fetch
+##### e) Fetch
 `git fetch` リモートリポジトリの最新履歴をローカルリポジトリに取得
 
 * `git fetch origin` デフォルトのリポジトリにあるブランチすべてを取得
 * `git fetch --prune` リモートに存在しなくなったブランチすべてローカルから削除
 * `git fetch --prune-tags` リモートに存在しなくなったタグすべてローカルから削除
 
-##### g) Rebase
+##### f) Rebase
 `git rebase [branch]` ブランチ現在地を対象ブランチにリベースする
 
 * `git rebase develop`
@@ -63,7 +72,7 @@
     * `git tag -a [name] -m 'any comments'` コメント付きでタグを作成
 * `git tag -d [name]` タグを削除
 
-### Local Rules
+### 📝 Local Rules
 ブランチ作成の目安として命名規則
 
 |prefix|意図|
