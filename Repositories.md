@@ -6,7 +6,7 @@
 `git clone git@github.com:xxxx/xxxx.git` 作成したリポジトリをローカル環境に複製
 
 * 複製元はGitHubのWebページ上にある[SSH clone URL]を指定
-* `git status` リポジトリの状況を確認
+* `git status` リポジトリの状況(現在のブランチや変更内容など)を確認
 * `git log` ログを出力
 
 #### a) Branches
