@@ -21,8 +21,14 @@
 * `git checkout -b any_feature origin/any_feature` ブランチ作成＆チェックアウトを併せて実行 `-b`
 
 ##### Git Flow
-* `brew install git-flow` Git Flow インストール
-    * コマンドで Git Flow を扱えるようにする
+コマンドで Git Flow を扱えるようにするため、 homebrew でインストール
+
+1. `sudo chown $USER /usr/local/lib/pkgconfig` 
+    * `/usr/local/lib/pkgconfig` でエラーになるため権限を付与
+1. `brew install git-flow` Git Flow インストール
+1. `cd /git/hello-world/git-tutorial`
+1. `git flow init -d` 初期化
+1. `git push origin develop` プッシュ
 
 ##### b) Pull
 `git pull` リモートブランチからローカルブランチにプル
