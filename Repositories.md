@@ -38,7 +38,8 @@
     * `origin` は、デフォルトのリポジトリの場所の別名
 
 #### c) Commits
-* `git add` ステージに追加
+* `git add .` すべてステージに追加
+* `git reset .` すべてステージから除去 
 * `git cherry-pick [commit id]` 指定したコミットをブランチ現在地に取り込む
     * `git cherry-pick 1c748c18c6f9251dfab092d094fab6ea43b7deb4` ユニークなコミットIDを指定
 * `git revert [commit id]` 指定したコミットを差し戻しする
