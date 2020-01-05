@@ -44,6 +44,9 @@
     * `git commit --amend --no-edit` エディタ立ち上げない
 * `git add .` すべてステージに追加
 * `git reset .` すべてステージから除去 
+    * `git reset --hard HEAD^` コミットを一つ前に取り消し修正無しにする
+    * `git reset --soft HEAD^` コミットを一つ前に取り消し修正をステージしたまま
+        * `git reset --soft HEAD~{3}` コミットを三つ前に取り消す
 * `git cherry-pick [commit id]` 指定したコミットをブランチ現在地に取り込む
     * `git cherry-pick 1c748c18c6f9251dfab092d094fab6ea43b7deb4` ユニークなコミットIDを指定
 * `git revert [commit id]` 指定したコミットを差し戻しする
