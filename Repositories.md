@@ -52,6 +52,8 @@
 * `git push [remote repository] [branch]` リモートとローカルの対象のブランチ名が同じ場合は省略可能
 * `git push origin [branch]` 対象のブランチをプッシュする
     * `git push origin HEAD` ブランチ名を省略可能
+    * `git push --force origin feature/test` 強制プッシュ
+        * `--force` の代わりに `-f` でも可
 
 ##### e) Fetch
 `git fetch` リモートリポジトリの最新履歴をローカルリポジトリに取得
