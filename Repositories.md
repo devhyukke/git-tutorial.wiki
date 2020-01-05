@@ -28,7 +28,7 @@
 1. `brew install git-flow` Git Flow インストール
 1. `cd /git/hello-world/git-tutorial`
 1. `git flow init -d` 初期化
-1. `git push origin develop` プッシュ
+1. `git push --all` すべてプッシュ
 
 ##### b) Pull
 `git pull` リモートブランチからローカルブランチにプル
