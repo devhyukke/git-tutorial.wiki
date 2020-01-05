@@ -97,3 +97,4 @@
 * [Git GUI クライアントについて](https://qiita.com/makua/items/99da59d3ef174787dc9a)
     * [Sourcetree - ATLASSIAN](https://ja.atlassian.com/software/sourcetree)
     * [Fork](https://git-fork.com)
+* [自分用メモ](https://qiita.com/Naoki206/items/e5520453f92dcd4274f1)
