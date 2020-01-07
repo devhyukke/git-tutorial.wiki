@@ -45,6 +45,11 @@
 * `git add .` すべてステージに追加
 * `git reset .` すべてステージから除去 
     * `git reset --hard HEAD^` コミットを一つ前に取り消し修正無しにする
+        * リベース済みのブランチを削除せずに最新化
+            ```java
+            git fetch
+            git reset --hard origin/feature/test
+            ```
     * `git reset --soft HEAD^` コミットを一つ前に取り消し修正をステージしたまま
         * `git reset --soft HEAD~{3}` コミットを三つ前に取り消す
 * `git cherry-pick [commit id]` 指定したコミットをブランチ現在地に取り込む
@@ -106,3 +111,4 @@
     * [Sourcetree - ATLASSIAN](https://ja.atlassian.com/software/sourcetree)
     * [Fork](https://git-fork.com)
 * [自分用メモ](https://qiita.com/Naoki206/items/e5520453f92dcd4274f1)
+* https://qiita.com/yaotti/items/b64ab993c78a47941869
